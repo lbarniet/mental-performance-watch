@@ -1,0 +1,223 @@
+[
+  {
+    "id": "confidence",
+    "category": "Performance mentale",
+    "name": "Confiance en soi",
+    "keywords": [
+      "self-confidence",
+      "sport confidence",
+      "athletic confidence",
+      "self-efficacy",
+      "athletic self-efficacy"
+    ]
+  },
+  {
+    "id": "attention",
+    "category": "Performance mentale",
+    "name": "Concentration et attention",
+    "keywords": [
+      "attention",
+      "concentration",
+      "attentional control",
+      "selective attention",
+      "focus"
+    ]
+  },
+  {
+    "id": "stress",
+    "category": "Régulation psychologique",
+    "name": "Stress et anxiété",
+    "keywords": [
+      "stress",
+      "competitive anxiety",
+      "sport anxiety",
+      "performance anxiety"
+    ]
+  },
+  {
+    "id": "goals",
+    "category": "Performance mentale",
+    "name": "Fixation d'objectifs",
+    "keywords": [
+      "goal setting",
+      "performance goals",
+      "mastery goals",
+      "goal orientation"
+    ]
+  },
+  {
+    "id": "imagery",
+    "category": "Performance mentale",
+    "name": "Imagerie mentale",
+    "keywords": [
+      "mental imagery",
+      "imagery",
+      "visualization",
+      "visualisation",
+      "motor imagery"
+    ]
+  },
+  {
+    "id": "injury",
+    "category": "Santé mentale et bien-être",
+    "name": "Blessure et réathlétisation",
+    "keywords": [
+      "sport injury",
+      "athletic injury",
+      "psychological response to injury",
+      "rehabilitation",
+      "return to sport",
+      "fear of reinjury"
+    ]
+  },
+  {
+    "id": "burnout",
+    "category": "Santé mentale et bien-être",
+    "name": "Burnout et surentraînement",
+    "keywords": [
+      "athlete burnout",
+      "sport burnout",
+      "emotional exhaustion",
+      "overtraining"
+    ]
+  },
+  {
+    "id": "wellbeing",
+    "category": "Santé mentale et bien-être",
+    "name": "Bien-être et santé mentale",
+    "keywords": [
+      "mental health",
+      "psychological well-being",
+      "athlete wellbeing",
+      "psychological distress"
+    ]
+  },
+  {
+    "id": "sleep",
+    "category": "Santé mentale et bien-être",
+    "name": "Sommeil et récupération",
+    "keywords": [
+      "sleep",
+      "sleep quality",
+      "mental recovery",
+      "mental fatigue",
+      "psychological recovery"
+    ]
+  },
+  {
+    "id": "motivation",
+    "category": "Motivation et développement",
+    "name": "Motivation et autodétermination",
+    "keywords": [
+      "sport motivation",
+      "intrinsic motivation",
+      "self-determination theory",
+      "basic psychological needs",
+      "amotivation"
+    ]
+  },
+  {
+    "id": "resilience",
+    "category": "Régulation psychologique",
+    "name": "Résilience et coping",
+    "keywords": [
+      "resilience",
+      "psychological resilience",
+      "coping strategies",
+      "adversity",
+      "coping skills"
+    ]
+  },
+  {
+    "id": "routines",
+    "category": "Performance mentale",
+    "name": "Routines et self-talk",
+    "keywords": [
+      "pre-performance routines",
+      "performance routines",
+      "self-talk",
+      "self-instruction"
+    ]
+  },
+  {
+    "id": "flow",
+    "category": "Performance mentale",
+    "name": "Flow et expérience optimale",
+    "keywords": [
+      "flow state",
+      "flow experience",
+      "optimal experience",
+      "psychological flow"
+    ]
+  },
+  {
+    "id": "intervention",
+    "category": "Intervention et accompagnement",
+    "name": "Intervention en préparation mentale",
+    "keywords": [
+      "mental skills training",
+      "psychological skills training",
+      "mental training intervention",
+      "psychological intervention"
+    ]
+  },
+  {
+    "id": "team",
+    "category": "Performance collective",
+    "name": "Leadership et dynamique collective",
+    "keywords": [
+      "sport leadership",
+      "team dynamics",
+      "team cohesion",
+      "collective efficacy",
+      "team communication"
+    ]
+  },
+  {
+    "id": "mindfulness",
+    "category": "Régulation psychologique",
+    "name": "Pleine conscience et acceptation",
+    "keywords": [
+      "mindfulness",
+      "acceptance",
+      "acceptance and commitment therapy",
+      "psychological flexibility",
+      "mindfulness-based"
+    ]
+  },
+  {
+    "id": "choking",
+    "category": "Régulation psychologique",
+    "name": "Choking under pressure",
+    "keywords": [
+      "choking under pressure",
+      "performance breakdown",
+      "pressure-induced performance failure",
+      "reinvestment"
+    ]
+  },
+  {
+    "id": "identity",
+    "category": "Motivation et développement",
+    "name": "Identité sportive et transitions",
+    "keywords": [
+      "athletic identity",
+      "sport identity",
+      "career transition",
+      "athletic retirement",
+      "career termination"
+    ]
+  },
+  {
+    "id": "skills",
+    "category": "Intervention et accompagnement",
+    "name": "Compétences psychologiques",
+    "keywords": [
+      "psychological skills",
+      "mental skills",
+      "psychological competencies",
+      "mental toughness",
+      "psychological characteristics"
+    ]
+  }
+]
